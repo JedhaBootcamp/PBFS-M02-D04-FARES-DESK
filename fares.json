@@ -1,5 +1,5 @@
 [
-  {"from": "Da Nang", "to": "New York", "cabin": "Business", "fare": 16000, "journey_time": "23 h"},
+  {"from": "Da Nang", "to": "New York", "cabin": "Business", "fare": 675, "journey_time": "23 h"},
   {"from": "Hanoi", "to": "New York", "cabin": "Business", "fare": 15800, "journey_time": "22 h"},
   {"from": "Ho Chi Minh City", "to": "London", "cabin": "Business", "fare": 9400, "journey_time": "17 h"},
   {"from": "Hanoi", "to": "Paris", "cabin": "Business", "fare": 9100, "journey_time": "16 h"},
