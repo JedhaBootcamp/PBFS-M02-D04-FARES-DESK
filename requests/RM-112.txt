@@ -1,0 +1,4 @@
+Request RM-112, from the revenue team
+Route: Hanoi to Paris, Business
+New fare: 9100
+Reason: fuel surcharge from 1 January
